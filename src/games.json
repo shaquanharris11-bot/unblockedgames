@@ -1,0 +1,44 @@
+[
+  {
+    "id": "1",
+    "title": "2048",
+    "description": "Join the numbers and get to the 2048 tile!",
+    "thumbnail": "https://picsum.photos/seed/2048/400/300",
+    "url": "https://play2048.co/"
+  },
+  {
+    "id": "2",
+    "title": "Hextris",
+    "description": "An addictive puzzle game inspired by Tetris.",
+    "thumbnail": "https://picsum.photos/seed/hextris/400/300",
+    "url": "https://hextris.io/"
+  },
+  {
+    "id": "3",
+    "title": "Flappy Bird (Clone)",
+    "description": "Classic flappy bird experience in your browser.",
+    "thumbnail": "https://picsum.photos/seed/flappy/400/300",
+    "url": "https://flappybird.io/"
+  },
+  {
+    "id": "4",
+    "title": "Doodle Jump",
+    "description": "Jump as high as you can in this vertical platformer.",
+    "thumbnail": "https://picsum.photos/seed/jump/400/300",
+    "url": "https://doodlejump.io/"
+  },
+  {
+    "id": "5",
+    "title": "Pac-Man",
+    "description": "The arcade classic.",
+    "thumbnail": "https://picsum.photos/seed/pacman/400/300",
+    "url": "https://www.google.com/logos/2010/pacman10-i.html"
+  },
+  {
+    "id": "6",
+    "title": "Snake",
+    "description": "Grow your snake and avoid hitting the walls.",
+    "thumbnail": "https://picsum.photos/seed/snake/400/300",
+    "url": "https://www.google.com/logos/2010/pacman10-i.html"
+  }
+]
